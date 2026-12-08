@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Space | Space Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-quiz">
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">Space <span>Explore the Space</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a></li>
+          <li><a href="explore.html" class="nav-link"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a></li>
+          <li><a href="articles.html" class="nav-link"><span class="lang-ar">المقالات</span><span class="lang-en">Articles</span></a></li>
+          <li><a href="quiz.html" class="nav-link active"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Quiz</span></a></li>
+          <li><a href="space-data.html" class="nav-link"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a></li>
+        </ul>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button class="lang-btn" id="lang-btn">English</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section" style="padding-top: calc(var(--header-h) + 3rem); min-height: 85vh;">
+      <div class="container">
+        <div class="section-title">
+          <h2><span class="lang-ar">اختبار معلومات الفضاء والفلك</span><span class="lang-en">Space & Astronomy Quiz</span></h2>
+          <p><span class="lang-ar">أجب عن 10 أسئلة علمية موثقة واكتشف تقييمك ورتبتك الفلكية</span><span class="lang-en">Answer 10 verified space science questions and discover your cosmic rank!</span></p>
+        </div>
+
+        <div class="quiz-box">
+          <div id="quiz-body">
+            <div class="quiz-head">
+              <span class="badge" id="q-counter">السؤال 1 من 10</span>
+              <span style="color:var(--accent-gold); font-weight:700;" id="q-score">النقاط: 0</span>
+            </div>
+
+            <div class="progress-bar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <h3 class="question-text" id="question-text">جارٍ تحميل السؤال...</h3>
+            <div class="options-list" id="options-list"></div>
+            <div class="quiz-fb" id="quiz-feedback"></div>
+
+            <div class="quiz-foot">
+              <span style="font-size:0.85rem; color:var(--text-muted);">
+                <span class="lang-ar">اختر إجابة واحدة للتحقق الفوري</span>
+                <span class="lang-en">Select an answer for immediate feedback</span>
+              </span>
+              <button class="btn-gold" id="next-btn" disabled>
+                <span class="lang-ar">السؤال التالي</span>
+                <span class="lang-en">Next Question</span> →
+              </button>
+            </div>
+          </div>
+
+          <div class="result-screen" id="quiz-result">
+            <h2>
+              <span class="lang-ar">اكتمل الاختبار بنجاح 🌟</span>
+              <span class="lang-en">Quiz Completed! 🌟</span>
+            </h2>
+            <div class="result-score" id="result-score">0 / 100</div>
+            <p style="font-size:1.4rem; color:var(--accent-gold); font-weight:700; margin-bottom:1.5rem;" id="result-rank">رائد فضاء أسطوري</p>
+            <p style="color:#cbd5e1; margin-bottom:2rem;">
+              <span class="lang-ar">شكرًا لمشاركتك في اختبار الفضاء. يمكنك إعادة المحاولة في أي وقت لتثبيت معلوماتك</span>
+              <span class="lang-en">Thank you for testing your cosmic knowledge. Retake anytime to improve your score!</span>
+            </p>
+            <button class="btn-gold" id="restart-btn">
+              <span class="lang-ar">إعادة الاختبار من جديد 🔄</span>
+              <span class="lang-en">Retake Quiz 🔄</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+        <a href="explore.html"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a>
+        <a href="articles.html"><span class="lang-ar">المقالات والعلوم</span><span class="lang-en">Articles</span></a>
+        <a href="quiz.html"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Space Quiz</span></a>
+        <a href="space-data.html"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a>
+      </div>
+      <p>
+        <span class="lang-ar">• مسابقة فلكية مستندة إلى أبحاث ناسا.</span>
+        <span class="lang-en">• Space science challenge powered by NASA facts.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the Space | نافذة على الفضاء</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-data">
+
+  <!-- Passing Cosmic Sky Layer -->
+  <div class="space-sky" aria-hidden="true">
+    <div class="shooting-star"></div>
+    <div class="shooting-star star-2"></div>
+    <div class="passing-satellite"><i class="fa-solid fa-satellite"></i></div>
+    <div class="passing-astronaut"><i class="fa-solid fa-user-astronaut"></i></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">Space <span>Explore the </span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a></li>
+          <li><a href="explore.html" class="nav-link"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a></li>
+          <li><a href="articles.html" class="nav-link"><span class="lang-ar">المقالات</span><span class="lang-en">Articles</span></a></li>
+          <li><a href="quiz.html" class="nav-link"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Quiz</span></a></li>
+          <li><a href="space-data.html" class="nav-link active"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a></li>
+        </ul>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button class="lang-btn" id="lang-btn" type="button">English</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <section class="section" style="padding-top: calc(var(--header-h) + 2.5rem); min-height: 85vh;">
+      <div class="container" style="max-width: 980px;">
+        
+        <!-- Section Title & Subtitle -->
+        <div class="section-title" style="margin-bottom: 2.2rem;">
+          <h2>
+            <span class="lang-ar">نافذة على <span>الفضاء</span></span>
+            <span class="lang-en">A Window to <span>Space</span></span>
+          </h2>
+          <p>
+            <span class="lang-ar">رحلة يومية بين النجوم والمجرات، مع صور حقيقية ومعلومات علمية من وكالة ناسا.</span>
+            <span class="lang-en">A daily journey among stars and galaxies, featuring real imagery and astronomical data from NASA.</span>
+          </p>
+        </div>
+
+        <!-- NASA APOD Showcase Card -->
+        <div class="data-card data-showcase-card">
+
+          <!-- Loading State -->
+          <div id="data-loading" class="data-status-box" style="padding: 5rem 1.5rem;">
+            <div class="data-spinner"></div>
+            <p style="color: var(--accent-gold); font-weight:700; font-size:1.1rem; margin-bottom: 0.3rem;">
+              <span class="lang-ar">جاري جلب صورة اليوم...</span>
+              <span class="lang-en">Fetching today's space picture...</span>
+            </p>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">
+              <span class="lang-ar">اتصال مباشر بوكالة ناسا (NASA APOD)</span>
+              <span class="lang-en">Direct connection with NASA APOD</span>
+            </p>
+          </div>
+
+          <!-- Error State -->
+          <div id="data-error" class="data-error-box" style="display: none;">
+            <div class="data-error-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <h3 style="margin-bottom: 0.6rem; color:#fff;">
+              <span class="lang-ar">تعذر جلب صورة اليوم</span>
+              <span class="lang-en">Failed to Fetch Space Image</span>
+            </h3>
+            <p id="data-error-msg" style="max-width: 540px; margin: 0 auto 1.4rem; font-size: 0.95rem; line-height: 1.6;"></p>
+            <button id="data-retry-btn" class="btn-gold" type="button">
+              <i class="fa-solid fa-rotate-right"></i>
+              <span class="lang-ar">إعادة المحاولة</span>
+              <span class="lang-en">Retry</span>
+            </button>
+          </div>
+
+          <!-- Content State: Image as the Sole Focus -->
+          <div id="data-content" style="display: none;">
+            
+            <!-- Large Image Container -->
+            <div class="data-media-box showcase-media-box">
+              <div id="apod-media-wrap"></div>
+            </div>
+
+            <!-- Image Caption: Title, Date & View Full Image Link -->
+            <div class="data-caption">
+              <div class="data-caption-header">
+                <h3 id="apod-title" class="data-title"></h3>
+                <span class="data-date-badge">
+                  <i class="fa-regular fa-calendar"></i>
+                  <span id="apod-date"></span>
+                </span>
+              </div>
+              <div class="data-caption-actions">
+                <a id="apod-hd-link" href="#" target="_blank" rel="noopener noreferrer" class="nasa-link-btn">
+                  <i class="fa-solid fa-up-right-from-square"></i>
+                  <span class="lang-ar">مشاهدة الصورة كاملة</span>
+                  <span class="lang-en">View Full Image</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+        <a href="explore.html"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a>
+        <a href="articles.html"><span class="lang-ar">المقالات والعلوم</span><span class="lang-en">Articles</span></a>
+        <a href="quiz.html"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Space Quiz</span></a>
+        <a href="space-data.html"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a>
+      </div>
+      <p>
+        <span class="lang-ar">• يتم جلب البيانات الفضائية الحية مباشرة من واجهات برمجة تطبيقات ناسا الرسمية.</span>
+        <span class="lang-en">• Live space data powered directly by official NASA Open APIs.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/space-data.js"></script>
+</body>
+</html>

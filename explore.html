@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Explore the Space</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-explore">
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">Space <span>Explore the </span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a></li>
+          <li><a href="explore.html" class="nav-link active"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a></li>
+          <li><a href="articles.html" class="nav-link"><span class="lang-ar">المقالات</span><span class="lang-en">Articles</span></a></li>
+          <li><a href="quiz.html" class="nav-link"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Quiz</span></a></li>
+          <li><a href="space-data.html" class="nav-link"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a></li>
+        </ul>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button class="lang-btn" id="lang-btn">English</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Title & Celestial Cards Grid -->
+    <section class="section" style="padding-top: calc(var(--header-h) + 3rem); padding-bottom: 2rem;">
+      <div class="container">
+        <div class="section-title">
+          <h2><span class="lang-ar">استكشف عوالم المجموعة الشمسية</span><span class="lang-en">Explore Solar System Worlds</span></h2>
+          <p><span class="lang-ar">تعرّف على خصائص الكواكب والأجرام الفلكية ومعلومات موثقة من وكالة الفضاء الأمريكية ناسا.</span><span class="lang-en">Discover the physical properties of planets and celestial objects based on NASA data.</span></p>
+        </div>
+
+        <div class="grid">
+          <!-- 1. Mercury -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/mercury.jpg" alt="Mercury" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">عطارد</span><span class="lang-en">Mercury</span></h3>
+              <p class="card-text"><span class="lang-ar">أصغر كواكب المجموعة وأقربها للشمس. ليس له غلاف جوي حقيقي مما يسبب تفاوتًا حراريًا بين -180°C و 430°C.</span><span class="lang-en">Smallest and innermost planet. Without an atmosphere, it swings between -180°C and 430°C.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 4,879 كم | الجاذبية: 3.7 م/ث²</span><span class="lang-en">Diameter: 4,879 km | Gravity: 3.7 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 2. Venus -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/venus.jpg" alt="Venus" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">الزهرة</span><span class="lang-en">Venus</span></h3>
+              <p class="card-text"><span class="lang-ar">أشد الكواكب حرارة (465°C) لغلافه الجوي الكثيف المليء بثاني أكسيد الكربون، ويدور في اتجاه معاكس لمعظم الكواكب.</span><span class="lang-en">Hottest planet (465°C) with thick CO2 clouds, rotating retrograde (backwards) compared to others.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 12,104 كم | الجاذبية: 8.87 م/ث²</span><span class="lang-en">Diameter: 12,104 km | Gravity: 8.87 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 3. Earth -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/earth.jpg" alt="Earth" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">الأرض</span><span class="lang-en">Earth</span></h3>
+              <p class="card-text"><span class="lang-ar">كوكبنا الحي وموطن الحياة الوحيد المعروف حتى الآن، تغطي المياه 71% من سطحه ومحمي بمجال مغناطيسي قوي.</span><span class="lang-en">Our living home and only known world with life, covered 71% by oceans and shielded by a magnetic field.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 12,742 كم | الجاذبية: 9.81 م/ث²</span><span class="lang-en">Diameter: 12,742 km | Gravity: 9.81 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 4. Mars -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/mars.jpg" alt="Mars" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">المريخ</span><span class="lang-en">Mars</span></h3>
+              <p class="card-text"><span class="lang-ar">الكوكب الأحمر المغطى بأكسيد الحديد. يضم أعلى بركان (أوليمبوس مونس 22 كم) وأدلة قاطعة على جريان المياه قديمًا.</span><span class="lang-en">The Red Planet rich in iron oxide. Home to Olympus Mons (22 km) and ancient river deltas.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 6,779 كم | الجاذبية: 3.72 م/ث²</span><span class="lang-en">Diameter: 6,779 km | Gravity: 3.72 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 5. Jupiter -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/jupiter.jpg" alt="Jupiter" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">المشتري</span><span class="lang-en">Jupiter</span></h3>
+              <p class="card-text"><span class="lang-ar">عملاق غازي وملك الكواكب، كتلته تفوق كل الكواكب مجتمعة ويدور بسرعة ليكمل يومه في أقل من 10 ساعات وله 95 قمرًا.</span><span class="lang-en">Giant gas world, more massive than all others combined, spinning in under 10 hours with 95 moons.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 139,820 كم | الجاذبية: 24.79 م/ث²</span><span class="lang-en">Diameter: 139,820 km | Gravity: 24.79 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 6. Saturn -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/saturn.jpg" alt="Saturn" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">زحل</span><span class="lang-en">Saturn</span></h3>
+              <p class="card-text"><span class="lang-ar">لؤلؤة المجموعة الشمسية المشهورة بأجمل نظام حلقي من الجليد والغبار، وهو الكوكب الوحيد الأقل كثافة من الماء.</span><span class="lang-en">The ringed wonder encircled by ice boulder tracks, and the only planet less dense than water.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 116,460 كم | الجاذبية: 10.44 م/ث²</span><span class="lang-en">Diameter: 116,460 km | Gravity: 10.44 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 7. Uranus -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/uranus.jpg" alt="Uranus" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">أورانوس</span><span class="lang-en">Uranus</span></h3>
+              <p class="card-text"><span class="lang-ar">عملاق جليدي أزرق مخضر يتدحرج على جانبه بسبب ميلان محوره بـ 98 درجة، ويمتلك أبرد غلاف جوي (-224°C).</span><span class="lang-en">Pale cyan ice giant rolling on its side with a 98° tilt, having the coldest atmosphere (-224°C).</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 50,724 كم | الجاذبية: 8.69 م/ث²</span><span class="lang-en">Diameter: 50,724 km | Gravity: 8.69 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 8. Neptune -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/neptune.jpg" alt="Neptune" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">نبتون</span><span class="lang-en">Neptune</span></h3>
+              <p class="card-text"><span class="lang-ar">أبعد كوكب رسمي عن الشمس، يتميز بلون أزرق داكن ساحر وأسرع رياح كوكبية في النظام الشمسي (تتجاوز 2,100 كم/س).</span><span class="lang-en">Farthest planet, deep blue and swept by the fastest winds in the solar system (>2,100 km/h).</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 49,244 كم | الجاذبية: 11.15 م/ث²</span><span class="lang-en">Diameter: 49,244 km | Gravity: 11.15 m/s²</span></div>
+            </div>
+          </div>
+
+          <!-- 9. The Sun -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/sun.jpg" alt="The Sun" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">الشمس</span><span class="lang-en">The Sun</span></h3>
+              <p class="card-text"><span class="lang-ar">مفاعل الاندماج النووي الضخم الذي يحرق 600 مليون طن هيدروجين بالثانية، ويحوي 99.86% من كتلة المجموعة الشمسية.</span><span class="lang-en">Thermonuclear heart fusing 600M tons of hydrogen per second, making up 99.86% of system mass.</span></p>
+              <div class="card-meta"><span class="lang-ar">القطر: 1,392,700 كم | حرارة القلب: 15 مليون درجة</span><span class="lang-en">Diameter: 1,392,700 km | Core Temp: 15M°C</span></div>
+            </div>
+          </div>
+
+          <!-- 10. Black Holes -->
+          <div class="card">
+            <div class="card-img-wrap"><img class="card-img" src="assets/images/blackhole-gold.jpg" alt="Black Hole" loading="lazy"></div>
+            <div class="card-body">
+              <h3 class="card-title"><span class="lang-ar">الثقوب السوداء</span><span class="lang-en">Black Holes</span></h3>
+              <p class="card-text"><span class="lang-ar">أجرام ذات جاذبية فائقة لا يستطيع الضوء الهروب من أفق حدثها، تقبع في مراكز معظم المجرات الكبرى.</span><span class="lang-en">Superdense objects where gravity prevents even light from escaping past the event horizon.</span></p>
+              <div class="card-meta"><span class="lang-ar">الجاذبية: لانهائية بالمفردة | أفق الحدث</span><span class="lang-en">Gravity: Infinite at singularity | Event Horizon</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table Matrix -->
+    <section class="section" style="background: rgba(4, 7, 20, 0.7);">
+      <div class="container">
+        <div class="section-title">
+          <h2><span class="lang-ar">جدول المقارنة الفلكية الشامل</span><span class="lang-en">Planetary Comparison Matrix</span></h2>
+          <p><span class="lang-ar">أرقام ومقارنات فيزيائية مباشرة بين كواكب النظام الشمسي مستندة لبيانات ناسا.</span><span class="lang-en">Direct physical metrics of the solar system planets based on official NASA fact sheets.</span></p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar">الكوكب</span><span class="lang-en">Planet</span></th>
+                <th><span class="lang-ar">القطر (كم)</span><span class="lang-en">Diameter (km)</span></th>
+                <th><span class="lang-ar">البعد عن الشمس</span><span class="lang-en">Dist. from Sun</span></th>
+                <th><span class="lang-ar">طول اليوم</span><span class="lang-en">Day Length</span></th>
+                <th><span class="lang-ar">السنة المدارية</span><span class="lang-en">Orbital Period</span></th>
+                <th><span class="lang-ar">الأقمار</span><span class="lang-en">Moons</span></th>
+                <th><span class="lang-ar">الجاذبية</span><span class="lang-en">Gravity</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong><span class="lang-ar">عطارد</span><span class="lang-en">Mercury</span></strong></td><td>4,879</td><td>57.9 M km</td><td><span class="lang-ar">58.6 يوم أرضي</span><span class="lang-en">58.6 days</span></td><td><span class="lang-ar">88 يوم أرضي</span><span class="lang-en">88 days</span></td><td>0</td><td>3.7 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">الزهرة</span><span class="lang-en">Venus</span></strong></td><td>12,104</td><td>108.2 M km</td><td><span class="lang-ar">243 يوم أرضي</span><span class="lang-en">243 days</span></td><td><span class="lang-ar">225 يوم أرضي</span><span class="lang-en">225 days</span></td><td>0</td><td>8.87 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">الأرض</span><span class="lang-en">Earth</span></strong></td><td>12,742</td><td>149.6 M km</td><td><span class="lang-ar">23.9 ساعة</span><span class="lang-en">23.9 hrs</span></td><td><span class="lang-ar">365.25 يوم</span><span class="lang-en">365.25 days</span></td><td>1</td><td>9.81 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">المريخ</span><span class="lang-en">Mars</span></strong></td><td>6,779</td><td>227.9 M km</td><td><span class="lang-ar">24.6 ساعة</span><span class="lang-en">24.6 hrs</span></td><td><span class="lang-ar">687 يوم أرضي</span><span class="lang-en">687 days</span></td><td>2</td><td>3.72 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">المشتري</span><span class="lang-en">Jupiter</span></strong></td><td>139,820</td><td>778.6 M km</td><td><span class="lang-ar">9.9 ساعات</span><span class="lang-en">9.9 hrs</span></td><td><span class="lang-ar">11.86 سنة</span><span class="lang-en">11.86 yrs</span></td><td>95</td><td>24.79 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">زحل</span><span class="lang-en">Saturn</span></strong></td><td>116,460</td><td>1,433.5 M km</td><td><span class="lang-ar">10.7 ساعات</span><span class="lang-en">10.7 hrs</span></td><td><span class="lang-ar">29.45 سنة</span><span class="lang-en">29.45 yrs</span></td><td>146</td><td>10.44 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">أورانوس</span><span class="lang-en">Uranus</span></strong></td><td>50,724</td><td>2,872.5 M km</td><td><span class="lang-ar">17.2 ساعة</span><span class="lang-en">17.2 hrs</span></td><td><span class="lang-ar">84 سنة</span><span class="lang-en">84 yrs</span></td><td>28</td><td>8.69 m/s²</td></tr>
+              <tr><td><strong><span class="lang-ar">نبتون</span><span class="lang-en">Neptune</span></strong></td><td>49,244</td><td>4,495.1 M km</td><td><span class="lang-ar">16.1 ساعة</span><span class="lang-en">16.1 hrs</span></td><td><span class="lang-ar">164.8 سنة</span><span class="lang-en">164.8 yrs</span></td><td>16</td><td>11.15 m/s²</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+        <a href="explore.html"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a>
+        <a href="articles.html"><span class="lang-ar">المقالات والعلوم</span><span class="lang-en">Articles</span></a>
+        <a href="quiz.html"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Space Quiz</span></a>
+        <a href="space-data.html"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a>
+      </div>
+      <p>
+        <span class="lang-ar">• جميع البيانات مستندة إلى وكالة ناسا الرسمية.</span>
+        <span class="lang-en">• Sourced from official NASA datasets.</span>
+      </p>
+    </div>
+  </footer>
+<script src="js/main.js"></script>
+</body>
+</html>

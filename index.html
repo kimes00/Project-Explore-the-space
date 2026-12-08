@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the Space</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+
+  <!-- Passing Cosmic Sky Layer -->
+  <div class="space-sky" aria-hidden="true">
+    <div class="shooting-star"></div>
+    <div class="shooting-star star-2"></div>
+    <div class="passing-satellite"><i class="fa-solid fa-satellite"></i></div>
+    <div class="passing-astronaut"><i class="fa-solid fa-user-astronaut"></i></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">Space <span>Explore the </span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html" class="nav-link active"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a></li>
+          <li><a href="explore.html" class="nav-link"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a></li>
+          <li><a href="articles.html" class="nav-link"><span class="lang-ar">المقالات</span><span class="lang-en">Articles</span></a></li>
+          <li><a href="quiz.html" class="nav-link"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Quiz</span></a></li>
+          <li><a href="space-data.html" class="nav-link"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a></li>
+        </ul>
+      </nav>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button class="lang-btn" id="lang-btn" type="button">English</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>
+        <span class="lang-ar">استكشف أسرار <span>الكون الفسيح</span></span>
+        <span class="lang-en">Explore The <span>Boundless Universe</span></span>
+      </h1>
+      <p>
+        <span class="lang-ar">بوابتك الرقمية لاستكشاف كواكب المجموعة الشمسية وظواهر الفضاء بدقة علمية وصور حقيقية رائعة.</span>
+        <span class="lang-en">Your digital portal to explore the solar system worlds and deep space phenomena with scientific accuracy.</span>
+      </p>
+      <a href="#about-space-section" class="scroll-hint">
+        <span class="lang-ar">انتقل إلى الاكتشاف</span>
+        <span class="lang-en">Scroll to Discover</span>
+        <span>↓</span>
+      </a>
+    </section>
+
+    <!-- Space Definition & Interactive Facts Section -->
+    <section class="section" id="about-space-section" style="padding-top: 2rem;">
+      <div class="container">
+        
+        <!-- Definition Card -->
+        <div class="space-definition-card">
+          <div class="definition-grid">
+            <div class="definition-text">
+              <h3><span class="lang-ar">ما هو الفضاء الكوني؟</span><span class="lang-en">What is Outer Space?</span></h3>
+              <p>
+                <span class="lang-ar">الفضاء الخارجي هو الفراغ الشاسع ثلاثي الأبعاد الممتد خلف الغلاف الجوي للأجرام السماوية. ورغم الاعتقاد الشائع بأنه فراغ تام، إلا أنه في الحقيقة شبه فراغ (Hard Vacuum) يزخر بجسيمات متناثرة من الهيدروجين والهيليوم، وإشعاعات كهرومغناطيسية كونية، ومجالات مغناطيسية هائلة.</span>
+                <span class="lang-en">Outer space is the vast three-dimensional expanse existing beyond celestial atmospheres. While commonly thought of as pure emptiness, it is actually a hard vacuum populated by sparse hydrogen particles, cosmic electromagnetic radiation, and magnetic fields.</span>
+              </p>
+              <p>
+                <span class="lang-ar">يبدأ الفضاء رسمياً عند <strong>"خط كارمان"</strong> على ارتفاع 100 كيلومتر فوق سطح البحر، وتتكون 95% من طاقته وكتلته من المادة المظلمة والطاقة المظلمة غير المرئية التي تقود التوسع المتسارع للكون.</span>
+                <span class="lang-en">Space formally begins at the <strong>Kármán line</strong> (100 km / 62 miles above sea level). Remarkably, roughly 95% of the universe is composed of mysterious dark matter and dark energy driving cosmic expansion.</span>
+              </p>
+            </div>
+            <div>
+              <div class="card-img-wrap" style="aspect-ratio: 16/11; border-radius: 14px; border: 1px solid var(--border-gold); box-shadow: 0 10px 30px rgba(0,0,0,0.6);">
+                <img src="assets/images/gallery-spacewalk.jpg" alt="Astronaut in Space" class="card-img">
+                <span class="card-badge-top"><span class="lang-ar">انعدام الجاذبية</span><span class="lang-en">Zero Gravity</span></span>
+              </div>
+              <div class="definition-highlight">
+                <span class="lang-ar"> <strong>حقيقة كونية:</strong> لا ينتقل الصوت في الفضاء أبداً لعدم وجود جزيئات هواء لنقل الموجات الصوتية، فالكون يسوده صمت مطلق!</span>
+                <span class="lang-en"><strong>Cosmic Fact:</strong> Sound cannot travel in the vacuum of space because there are no molecules to transmit acoustic waves—the cosmos is utterly silent!</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Facts Header & Grid -->
+          <div style="margin-top: 3.2rem; text-align: center;">
+            <h4 style="font-size: 1.45rem; color: #fff; margin-bottom: 0.5rem;">
+              <span class="lang-ar"> حقائق كونية تفاعلية ( اضغط على البطاقات للتفاصيل)</span>
+              <span class="lang-en"> Interactive Cosmic Facts (Click Cards for Details)</span>
+            </h4>
+          </div>
+
+          <div class="interactive-facts-grid">
+            <!-- Fact 1 -->
+            <div class="fact-card" onclick="this.classList.toggle('active')">
+              <div class="fact-card-header">
+                <span class="fact-val">300,000 كم/ث</span>
+              </div>
+              <div class="fact-label"><span class="lang-ar">سرعة الضوء القصوى</span><span class="lang-en">Cosmic Speed Limit</span></div>
+              <div class="fact-hint"><span class="lang-ar"> اضغط لمعرفة المزيد</span><span class="lang-en"> Click to know more</span></div>
+              <div class="fact-details">
+                <span class="lang-ar">الضوء يستطيع الدوران حول كوكب الأرض 7.5 مرات في ثانية واحدة فقط، ويصل من القمر إلى الأرض في 1.3 ثانية فقط!</span>
+                <span class="lang-en">Light can circle the Earth 7.5 times in a single second, and travels from the Moon to Earth in just 1.3 seconds!</span>
+              </div>
+            </div>
+
+            <!-- Fact 2 -->
+            <div class="fact-card" onclick="this.classList.toggle('active')">
+              <div class="fact-card-header">
+                <span class="fact-val">13.8 مليار سنة</span>
+              </div>
+              <div class="fact-label"><span class="lang-ar">عمر الكون المقدر</span><span class="lang-en">Estimated Universe Age</span></div>
+              <div class="fact-hint"><span class="lang-ar"> اضغط لمعرفة المزيد</span><span class="lang-en"> Click to know more</span></div>
+              <div class="fact-details">
+                <span class="lang-ar">منذ الانفجار العظيم (Big Bang)، وما زال الكون يتسع ويتسارع تمدده في كل ثانية حتى هذه اللحظة!</span>
+                <span class="lang-en">Since the Big Bang, space has been expanding continuously at an accelerating rate across 93 billion light-years!</span>
+              </div>
+            </div>
+
+            <!-- Fact 3 -->
+            <div class="fact-card" onclick="this.classList.toggle('active')">
+              <div class="fact-card-header">
+                <span class="fact-val">-270.4°C</span>
+              </div>
+              <div class="fact-label"><span class="lang-ar">حرارة الفضاء السحيق</span><span class="lang-en">Deep Space Temperature</span></div>
+              <div class="fact-hint"><span class="lang-ar">اضغط لمعرفة المزيد</span><span class="lang-en"> Click to know more</span></div>
+              <div class="fact-details">
+                <span class="lang-ar">حرارة الفضاء أدفأ بـ 2.7 كلفن فقط من الصفر المطلق (-273.15°C) بفعل إشعاع الخلفية الكونية المتبقي من الانفجار العظيم.</span>
+                <span class="lang-en">Space is merely 2.7 Kelvin above absolute zero (-273.15°C), warmed only by the faint cosmic microwave background.</span>
+              </div>
+            </div>
+
+            <!-- Fact 4 -->
+            <div class="fact-card" onclick="this.classList.toggle('active')">
+              <div class="fact-card-header">
+                <span class="fact-val">95%</span>
+              </div>
+              <div class="fact-label"><span class="lang-ar">الكون المظلم المجهول</span><span class="lang-en">The Unknown Dark Universe</span></div>
+              <div class="fact-hint"><span class="lang-ar">اضغط لمعرفة المزيد</span><span class="lang-en"> Click to know more</span></div>
+              <div class="fact-details">
+                <span class="lang-ar">كل الذرات والنجوم والمجرات التي نراها تشكل 5% فقط من الكون؛ أما الباقي فمادة مظلمة (27%) وطاقة مظلمة (68%)!</span>
+                <span class="lang-en">All visible matter—stars, planets, and galaxies—accounts for only 5% of the cosmos; 95% is dark matter and dark energy!</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Planetary Order Table Section -->
+    <section class="section" id="planets-section">
+      <div class="container">
+        <div class="section-title">
+          <h2><span class="lang-ar">ترتيب كواكب النظام الشمسي</span><span class="lang-en">Planets of the Solar System</span></h2>
+          <p><span class="lang-ar">الكواكب الثمانية بالترتيب حسب بعدها عن الشمس وتصنيفها العلمي ووصف موجز لكل منها.</span><span class="lang-en">The eight major planets in order from the Sun, their classification, and brief overviews.</span></p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:60px; text-align:center;"><span class="lang-ar">#</span><span class="lang-en">#</span></th>
+                <th><span class="lang-ar">الكوكب</span><span class="lang-en">Planet</span></th>
+                <th><span class="lang-ar">التصنيف</span><span class="lang-en">Classification</span></th>
+                <th><span class="lang-ar">وصف موجز</span><span class="lang-en">Brief Overview</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">1</span></td>
+                <td><strong><span class="lang-ar">عطارد</span><span class="lang-en">Mercury</span></strong></td>
+                <td><span class="tag-rock"><span class="lang-ar">كوكب صخري داخلي</span><span class="lang-en">Terrestrial Planet</span></span></td>
+                <td><span class="lang-ar">أصغر كواكب المجموعة وأقربها إلى الشمس، يعاني من تباين حراري شديد ولا يمتلك غلافًا جويًا.</span><span class="lang-en">Smallest and innermost planet, enduring extreme thermal swings with no heat-trapping atmosphere.</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">2</span></td>
+                <td><strong><span class="lang-ar">الزهرة</span><span class="lang-en">Venus</span></strong></td>
+                <td><span class="tag-rock"><span class="lang-ar">كوكب صخري داخلي</span><span class="lang-en">Terrestrial Planet</span></span></td>
+                <td><span class="lang-ar">أشد كواكب النظام الشمسي حرارة (465°C) بسبب الاحتباس الحراري الجامح، ويدور في اتجاه معاكس لمعظم الكواكب.</span><span class="lang-en">Hottest planet (465°C) due to a runaway greenhouse effect; rotates backwards (retrograde).</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">3</span></td>
+                <td><strong><span class="lang-ar">الأرض</span><span class="lang-en">Earth</span></strong></td>
+                <td><span class="tag-rock"><span class="lang-ar">كوكب صخري (مأهول)</span><span class="lang-en">Terrestrial (Habitable)</span></span></td>
+                <td><span class="lang-ar">الموطن الوحيد المعروف للحياة، تغطي المحيطات 71% من سطحه ومحمي بغلاف جوي غني بالأكسجين.</span><span class="lang-en">The only known world harboring life, covered 71% by water and sheltered by a protective atmosphere.</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">4</span></td>
+                <td><strong><span class="lang-ar">المريخ</span><span class="lang-en">Mars</span></strong></td>
+                <td><span class="tag-rock"><span class="lang-ar">كوكب صخري (الكوكب الأحمر)</span><span class="lang-en">Terrestrial (Red Planet)</span></span></td>
+                <td><span class="lang-ar">عالم صحراوي بارد غني بأكسيد الحديد، يضم أعلى بركان (أوليمبوس مونس) وأودية تثبت تدفق المياه قديمًا.</span><span class="lang-en">Cold desert world rich in iron oxide, hosting solar system's tallest volcano (Olympus Mons).</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">5</span></td>
+                <td><strong><span class="lang-ar">المشتري</span><span class="lang-en">Jupiter</span></strong></td>
+                <td><span class="tag-gas"><span class="lang-ar">عملاق غازي</span><span class="lang-en">Gas Giant</span></span></td>
+                <td><span class="lang-ar">أضخم كواكب النظام الشمسي، كتلته تفوق جميع الكواكب مجتمعة، وتدور فيه عاصفة البقعة الحمراء العظيمة.</span><span class="lang-en">Largest planet, more massive than all others combined, featuring the famous Great Red Spot.</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">6</span></td>
+                <td><strong><span class="lang-ar">زحل</span><span class="lang-en">Saturn</span></strong></td>
+                <td><span class="tag-gas"><span class="lang-ar">عملاق غازي ذو حلقات</span><span class="lang-en">Ringed Gas Giant</span></span></td>
+                <td><span class="lang-ar">لؤلؤة الفضاء المشهورة بأجمل نظام حلقي من الجليد والغبار، وهو الكوكب الوحيد الأقل كثافة من الماء.</span><span class="lang-en">Adorned with a spectacular ice ring system, and is the only planet less dense than liquid water.</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">7</span></td>
+                <td><strong><span class="lang-ar">أورانوس</span><span class="lang-en">Uranus</span></strong></td>
+                <td><span class="tag-ice"><span class="lang-ar">عملاق جليدي</span><span class="lang-en">Ice Giant</span></span></td>
+                <td><span class="lang-ar">عملاق جليدي أزرق مخضر يتميز بمحور دوران مائل بشدة (98 درجة) تجعله يتدحرج على جانبه.</span><span class="lang-en">Pale cyan ice giant with a radical 98° axial tilt, rotating on its side around the Sun.</span></td>
+              </tr>
+              <tr>
+                <td style="text-align:center;"><span class="planet-num">8</span></td>
+                <td><strong><span class="lang-ar">نبتون</span><span class="lang-en">Neptune</span></strong></td>
+                <td><span class="tag-ice"><span class="lang-ar">عملاق جليدي</span><span class="lang-en">Ice Giant</span></span></td>
+                <td><span class="lang-ar">أبعد كواكب مجموعتنا، تعصف بأجوائه أسرع رياح كوكبية تم رصدها متجاوزة 2,100 كم/ساعة.</span><span class="lang-en">Most distant official planet, swept by supersonic winds exceeding 2,100 km/h.</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html"><span class="lang-ar">الرئيسية</span><span class="lang-en">Home</span></a>
+        <a href="explore.html"><span class="lang-ar">اكتشف الفضاء</span><span class="lang-en">Explore</span></a>
+        <a href="articles.html"><span class="lang-ar">المقالات والعلوم</span><span class="lang-en">Articles</span></a>
+        <a href="quiz.html"><span class="lang-ar">اختبار الفضاء</span><span class="lang-en">Space Quiz</span></a>
+        <a href="space-data.html"><span class="lang-ar">نافذة على الفضاء</span><span class="lang-en">Window to Space</span></a>
+      </div>
+      <p>
+        <span class="lang-ar">• مشروع تعليمي فلكي مبسط مستند إلى بيانات ناسا الرسمية.</span>
+        <span class="lang-en">• Educational astronomy project based on official NASA data.</span>
+        <br>
+         <span class="lang-en">• Created by : Esraa sameer tashan</span>
+          <span class="lang-ar"> Created by : Esraa sameer tashan</span>
+      </p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
